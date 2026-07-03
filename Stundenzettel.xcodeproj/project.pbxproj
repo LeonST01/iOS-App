@@ -37,7 +37,7 @@
 		4492AA51353B4272A5EA7A12 /* BalanceRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceRing.swift; sourceTree = "<group>"; };
 		F4A61280946D4E40827BFAAA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		CB351BC16FF84C7EA502551D /* BalanceCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceCalculator.swift; sourceTree = "<group>"; };
-		6BF42D84F5204A05856AAC1D /* Date+Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Date+Formatting.swift; sourceTree = "<group>"; };
+		6BF42D84F5204A05856AAC1D /* Date+Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Formatting.swift"; sourceTree = "<group>"; };
 		15E5DEB0982D41EFBE7481D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C57897547E8C4DDFAE591C2B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		E8F23F3FC6AE46198B4D4216 /* Stundenzettel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stundenzettel.app; sourceTree = BUILT_PRODUCTS_DIR; };

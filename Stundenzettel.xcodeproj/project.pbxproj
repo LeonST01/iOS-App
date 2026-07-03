@@ -1,0 +1,457 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		07F843A64A214341857DCD58 /* StundenzettelApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C5131322D6D4556A446994D /* StundenzettelApp.swift */; };
+		2217099C95BD4CE1AD950F07 /* Weekday.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8C2FA8A256A24100AD37C34C /* Weekday.swift */; };
+		756F5E9FAB8E4268A966ED39 /* WorkSegment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 174FEB9669CF479A94C69A8D /* WorkSegment.swift */; };
+		F8D058F1A556405385AC4830 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19ACEA9F1F894FAFAFCE9373 /* AppSettings.swift */; };
+		D3F6A9B50A13418287D2923D /* RootTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40A6076D58214CF0811D5D59 /* RootTabView.swift */; };
+		763F14B58014456AA94D8521 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8FBF45DCFAF4EB18F47F25D /* TodayView.swift */; };
+		03C19E7404DC4BD79C50D371 /* SegmentRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = F16319F2309948038E43691D /* SegmentRow.swift */; };
+		B3485810E4674C92BC7A68B6 /* SegmentEditorSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0706564074074B009B72BAF8 /* SegmentEditorSheet.swift */; };
+		86496078758E49B6AD59F62C /* WeekView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7046026257B4BA9B5459078 /* WeekView.swift */; };
+		5AC3EF4ABD8C4242BA800B5C /* BalanceRing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4492AA51353B4272A5EA7A12 /* BalanceRing.swift */; };
+		78ADD3DB39FD4745893F783E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4A61280946D4E40827BFAAA /* SettingsView.swift */; };
+		1D1D226677954D00AA05A99D /* BalanceCalculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB351BC16FF84C7EA502551D /* BalanceCalculator.swift */; };
+		60CB6CAC0E064335924ECF29 /* Date+Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6BF42D84F5204A05856AAC1D /* Date+Formatting.swift */; };
+		EE398E3612684795B7DC6EA8 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 15E5DEB0982D41EFBE7481D0 /* Assets.xcassets */; };
+		9B317C9A0B0B491D98F4DC8D /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C57897547E8C4DDFAE591C2B /* Preview Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2C5131322D6D4556A446994D /* StundenzettelApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StundenzettelApp.swift; sourceTree = "<group>"; };
+		8C2FA8A256A24100AD37C34C /* Weekday.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Weekday.swift; sourceTree = "<group>"; };
+		174FEB9669CF479A94C69A8D /* WorkSegment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WorkSegment.swift; sourceTree = "<group>"; };
+		19ACEA9F1F894FAFAFCE9373 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		40A6076D58214CF0811D5D59 /* RootTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootTabView.swift; sourceTree = "<group>"; };
+		F8FBF45DCFAF4EB18F47F25D /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		F16319F2309948038E43691D /* SegmentRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentRow.swift; sourceTree = "<group>"; };
+		0706564074074B009B72BAF8 /* SegmentEditorSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SegmentEditorSheet.swift; sourceTree = "<group>"; };
+		E7046026257B4BA9B5459078 /* WeekView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeekView.swift; sourceTree = "<group>"; };
+		4492AA51353B4272A5EA7A12 /* BalanceRing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceRing.swift; sourceTree = "<group>"; };
+		F4A61280946D4E40827BFAAA /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CB351BC16FF84C7EA502551D /* BalanceCalculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BalanceCalculator.swift; sourceTree = "<group>"; };
+		6BF42D84F5204A05856AAC1D /* Date+Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Date+Formatting.swift; sourceTree = "<group>"; };
+		15E5DEB0982D41EFBE7481D0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C57897547E8C4DDFAE591C2B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		E8F23F3FC6AE46198B4D4216 /* Stundenzettel.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Stundenzettel.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E969E4E892EE43E19F7BE2A9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		FB370ADD203F4D819D209B8A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				2C5131322D6D4556A446994D /* StundenzettelApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3071459ACEFE42798FABBB2A /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				8C2FA8A256A24100AD37C34C /* Weekday.swift */,
+				174FEB9669CF479A94C69A8D /* WorkSegment.swift */,
+				19ACEA9F1F894FAFAFCE9373 /* AppSettings.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		511D7F3BA05D4BF4BA826647 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				F8FBF45DCFAF4EB18F47F25D /* TodayView.swift */,
+				F16319F2309948038E43691D /* SegmentRow.swift */,
+				0706564074074B009B72BAF8 /* SegmentEditorSheet.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		432DCE98F15044D6BFB90170 /* Week */ = {
+			isa = PBXGroup;
+			children = (
+				E7046026257B4BA9B5459078 /* WeekView.swift */,
+				4492AA51353B4272A5EA7A12 /* BalanceRing.swift */,
+			);
+			path = Week;
+			sourceTree = "<group>";
+		};
+		A8FB7B0CD29A4D398EC8C148 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F4A61280946D4E40827BFAAA /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		84F590DB700B4F65A7AC5ED9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CB351BC16FF84C7EA502551D /* BalanceCalculator.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AF16F87294C047E4B6E8CC0C /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				6BF42D84F5204A05856AAC1D /* Date+Formatting.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		E4DFFAD5B2AD456FBFF7C7D4 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				C57897547E8C4DDFAE591C2B /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		B924FF95A7ED4257975CF69F /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				40A6076D58214CF0811D5D59 /* RootTabView.swift */,
+				511D7F3BA05D4BF4BA826647 /* Today */,
+				432DCE98F15044D6BFB90170 /* Week */,
+				A8FB7B0CD29A4D398EC8C148 /* Settings */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		5DF85F07ADBC4D759F1CF3E4 /* Stundenzettel */ = {
+			isa = PBXGroup;
+			children = (
+				FB370ADD203F4D819D209B8A /* App */,
+				3071459ACEFE42798FABBB2A /* Models */,
+				B924FF95A7ED4257975CF69F /* Views */,
+				84F590DB700B4F65A7AC5ED9 /* Services */,
+				AF16F87294C047E4B6E8CC0C /* Extensions */,
+				15E5DEB0982D41EFBE7481D0 /* Assets.xcassets */,
+				E4DFFAD5B2AD456FBFF7C7D4 /* Preview Content */,
+			);
+			path = Stundenzettel;
+			sourceTree = "<group>";
+		};
+		8888780FE34D481E9E17D960 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E8F23F3FC6AE46198B4D4216 /* Stundenzettel.app */,
+			);
+			sourceTree = "<group>";
+		};
+		419E0EAD47EF4ACB817C0643 = {
+			isa = PBXGroup;
+			children = (
+				5DF85F07ADBC4D759F1CF3E4 /* Stundenzettel */,
+				8888780FE34D481E9E17D960 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1E0CA331080A464199134C8C /* Stundenzettel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DF5022AA04C049F8AA613A56 /* Build configuration list for PBXNativeTarget "Stundenzettel" */;
+			buildPhases = (
+				64E080ECE42346089751FF1F /* Sources */,
+				E969E4E892EE43E19F7BE2A9 /* Frameworks */,
+				7D853F73DDAE48DFB8EB04B9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Stundenzettel;
+			productName = Stundenzettel;
+			productReference = E8F23F3FC6AE46198B4D4216 /* Stundenzettel.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0A977794B346491CBC7F3537 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					1E0CA331080A464199134C8C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 7DDE388E98D34CCF8FFC47BA /* Build configuration list for PBXProject "Stundenzettel" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = de;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				de,
+				Base,
+			);
+			mainGroup = 419E0EAD47EF4ACB817C0643;
+			productRefGroup = 8888780FE34D481E9E17D960 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1E0CA331080A464199134C8C /* Stundenzettel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7D853F73DDAE48DFB8EB04B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EE398E3612684795B7DC6EA8 /* Assets.xcassets in Resources */,
+				9B317C9A0B0B491D98F4DC8D /* Preview Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		64E080ECE42346089751FF1F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07F843A64A214341857DCD58 /* StundenzettelApp.swift in Sources */,
+				2217099C95BD4CE1AD950F07 /* Weekday.swift in Sources */,
+				756F5E9FAB8E4268A966ED39 /* WorkSegment.swift in Sources */,
+				F8D058F1A556405385AC4830 /* AppSettings.swift in Sources */,
+				D3F6A9B50A13418287D2923D /* RootTabView.swift in Sources */,
+				763F14B58014456AA94D8521 /* TodayView.swift in Sources */,
+				03C19E7404DC4BD79C50D371 /* SegmentRow.swift in Sources */,
+				B3485810E4674C92BC7A68B6 /* SegmentEditorSheet.swift in Sources */,
+				86496078758E49B6AD59F62C /* WeekView.swift in Sources */,
+				5AC3EF4ABD8C4242BA800B5C /* BalanceRing.swift in Sources */,
+				78ADD3DB39FD4745893F783E /* SettingsView.swift in Sources */,
+				1D1D226677954D00AA05A99D /* BalanceCalculator.swift in Sources */,
+				60CB6CAC0E064335924ECF29 /* Date+Formatting.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A1F83BB3E3F4447F946B23BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		346C7357EB414AB2B84BF890 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = fast;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B42D5FBD8C4E4C8383ACCF02 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Stundenzettel/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Stundenzettel;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leonst01.Stundenzettel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CDAAC76187604D22BFB69C39 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Stundenzettel/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Stundenzettel;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				"INFOPLIST_KEY_UISupportedInterfaceOrientations~ipad" = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leonst01.Stundenzettel;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7DDE388E98D34CCF8FFC47BA /* Build configuration list for PBXProject "Stundenzettel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A1F83BB3E3F4447F946B23BF /* Debug */,
+				346C7357EB414AB2B84BF890 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DF5022AA04C049F8AA613A56 /* Build configuration list for PBXNativeTarget "Stundenzettel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B42D5FBD8C4E4C8383ACCF02 /* Debug */,
+				CDAAC76187604D22BFB69C39 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0A977794B346491CBC7F3537 /* Project object */;
+}
